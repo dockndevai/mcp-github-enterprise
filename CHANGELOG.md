@@ -3,6 +3,13 @@
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/) and the project uses semver.
 
+## [0.2.1] - 2026-11-30
+
+### Maintenance
+- Weekly dependency/security maintenance: bumped `@types/node` 26.6.6 -> 26.6.11 and `vitest` 5.1.0 -> 5.1.2 (in-range patch/minor). This absorbs Dependabot PR #6 (`vitest` 5.1.0 -> 5.1.1), which auto-closes.
+- `npm audit` (prod and full) reported 0 vulnerabilities before and after; no fixes were needed.
+- GitHub Actions workflows already pin `actions/checkout`/`actions/setup-node` at `v7`; no change needed.
+
 ## [0.2.0] - 2026-11-11
 
 ### Security
