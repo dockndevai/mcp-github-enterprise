@@ -9,6 +9,8 @@ All notable changes to this project are documented here. The format follows
 - Weekly dependency/security maintenance: bumped `@types/node` 26.6.6 -> 26.6.11 and `vitest` 5.1.0 -> 5.1.2 (in-range patch/minor). This absorbs Dependabot PR #6 (`vitest` 5.1.0 -> 5.1.1), which auto-closes.
 - `npm audit` (prod and full) reported 0 vulnerabilities before and after; no fixes were needed.
 - GitHub Actions workflows already pin `actions/checkout`/`actions/setup-node` at `v7`; no change needed.
+- Security: fixed 1 critical advisory in the transitive `cross-spawn` dependency via `npm audit fix` (`cross-spawn` 7.0.6 -> 7.1.2): GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f. `npm audit` is now clean (0 vulnerabilities).
+- `npm outdated` reported nothing else in range to bump; no open Dependabot PRs; GitHub Actions pins unchanged (already current).
 
 ## [0.2.0] - 2026-11-11
 
